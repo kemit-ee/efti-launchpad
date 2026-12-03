@@ -10,7 +10,7 @@
 
 **AS A** verified partner
 **I WANT** a web UI for the full lifecycle — login, env create, image refs, version + counterparty selection, test runs, reports
-**SO THAT** I can use the testbed without integrating against raw APIs first.
+**SO THAT** I can use the launchpad without integrating against raw APIs first.
 
 **Open:** frontend tech stack.
 

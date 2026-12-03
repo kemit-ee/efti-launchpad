@@ -9,7 +9,7 @@
 <!-- issue-body:begin -->
 
 **AS A** verified partner creating an env
-**I WANT** the testbed to surface only the counterparties (marketplace and mock) and conformance suites that match my env's selected version-tuple
+**I WANT** the launchpad to surface only the counterparties (marketplace and mock) and conformance suites that match my env's selected version-tuple
 **SO THAT** I cannot accidentally pair an XSD-v1 Platform mock with an XSD-v2 partner Gate, and so my conformance suite always exercises the protocols I'm actually using.
 
 ## Acceptance Criteria
@@ -17,13 +17,13 @@
 ### Marketplace discovery filtering
 
 - [ ] When showing the marketplace counterparty list for a role-slot during env-create (Theme 3, E17), the Portal filters listings to only those whose declared supported tuples intersect the env's selected tuple.
-- [ ] If multiple compatible listings exist, all are shown; the partner picks one. The tie-break is partner-driven, not testbed-driven (no implicit ranking).
-- [ ] If zero compatible listings exist and the role-slot has a testbed mock available for the env's tuple, the mock is the only option shown.
+- [ ] If multiple compatible listings exist, all are shown; the partner picks one. The tie-break is partner-driven, not launchpad-driven (no implicit ranking).
+- [ ] If zero compatible listings exist and the role-slot has a launchpad mock available for the env's tuple, the mock is the only option shown.
 - [ ] If zero compatible listings exist and no compatible mock exists, the env-create is rejected at validation with an error naming the role and tuple.
 
-### Testbed mock version selection
+### Launchpad mock version selection
 
-- [ ] Each testbed mock (Theme 3, E13/E14/E15) advertises the tuples it supports. The orchestrator instantiates the mock variant matching the env's tuple.
+- [ ] Each launchpad mock (Theme 3, E13/E14/E15) advertises the tuples it supports. The orchestrator instantiates the mock variant matching the env's tuple.
 - [ ] A mock that does not support a given tuple is **not** silently substituted. Either it supports the tuple or it does not; if not, the env-create fails.
 
 ### Conformance suite selection

@@ -9,7 +9,7 @@
 <!-- issue-body:begin -->
 
 **AS AN** operator
-**I WANT** documented backup, restore, and DR for the testbed's central state
+**I WANT** documented backup, restore, and DR for the launchpad's central state
 **SO THAT** signed Reports, audit log, partner records, certifications, and marketplace state survive infrastructure / region failure and operator error.
 
 **Open:** RPO / RTO targets per state class.

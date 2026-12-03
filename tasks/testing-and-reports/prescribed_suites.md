@@ -9,7 +9,7 @@
 <!-- issue-body:begin -->
 
 **AS A** verified partner
-**I WANT** the testbed to run a fixed, version-matrix-aware conformance suite against my env, exercising the eFTI APIs my role exposes
+**I WANT** the launchpad to run a fixed, version-matrix-aware conformance suite against my env, exercising the eFTI APIs my role exposes
 **SO THAT** I get a pass/fail verdict comparable across partners, usable as certification basis (Theme 3, E16).
 
 **Open:**
@@ -37,7 +37,7 @@
 
 ### Counterparty interaction
 
-- [ ] The suite drives the env from the outside — through testbed mocks (Theme 3) and through the partner's exposed endpoints — never from inside the partner's containers.
+- [ ] The suite drives the env from the outside — through launchpad mocks (Theme 3) and through the partner's exposed endpoints — never from inside the partner's containers.
 - [ ] Counterparties (mock or marketplace) operate in their default deterministic profile during a prescribed suite run; behavioural-injection toggles are not used.
 
 ### Reporting
@@ -50,6 +50,6 @@
 
 - [ ] A partner can stop a running suite. Partial results are still reported, clearly marked partial.
 - [ ] Per-assertion retries are not automatic — a failing assertion is recorded as failing once. If the partner wants a rerun, they trigger a new suite run.
-- [ ] Infrastructure flakes (counterparty unreachable due to testbed network blip, etc.) are distinguished from partner-image failures and surfaced separately in the Report.
+- [ ] Infrastructure flakes (counterparty unreachable due to launchpad network blip, etc.) are distinguished from partner-image failures and surfaced separately in the Report.
 
 <!-- issue-body:end -->

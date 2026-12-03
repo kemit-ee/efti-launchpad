@@ -22,7 +22,7 @@
 ### Idle detection
 
 - [ ] An env is `running` while the orchestrator observes activity; `idle` after a period of no activity exceeding `idle_timeout`.
-- [ ] "Activity" is defined explicitly: any inbound request to the partner's images, any test-driver execution against the env, any partner-initiated Portal action against the env. Activity from testbed scrapers (health, metrics) does **not** count.
+- [ ] "Activity" is defined explicitly: any inbound request to the partner's images, any test-driver execution against the env, any partner-initiated Portal action against the env. Activity from launchpad scrapers (health, metrics) does **not** count.
 - [ ] The activity definition is documented and stable — partners can reason about whether their workload qualifies.
 
 ### Stop on prolonged idle

@@ -10,7 +10,7 @@
 
 **AS A** verified partner
 **I WANT** to create, inspect, stop, and delete envs through the Portal
-**SO THAT** I can spin up an isolated env containing my Docker image, with the testbed filling in the counterparties I am not playing.
+**SO THAT** I can spin up an isolated env containing my Docker image, with the launchpad filling in the counterparties I am not playing.
 
 **Open:**
 
@@ -36,7 +36,7 @@ The env state machine implements v0.2 §5 exactly:
 
 ### Inspection
 
-- [ ] A partner can read the full state of their env: current state, the image and its actual digest, all counterparty bindings (and whether each is a certified marketplace service or a testbed mock), version-matrix selections, lifecycle parameters and remaining budgets (time-to-idle, time-to-delete), resource usage vs limits.
+- [ ] A partner can read the full state of their env: current state, the image and its actual digest, all counterparty bindings (and whether each is a certified marketplace service or a launchpad mock), version-matrix selections, lifecycle parameters and remaining budgets (time-to-idle, time-to-delete), resource usage vs limits.
 - [ ] Inspection is read-only — it never mutates state and never blocks running envs.
 
 ### Partner-initiated stop and delete

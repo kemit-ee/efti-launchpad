@@ -1,4 +1,4 @@
-# eFTI Testbed — Themes & Epics
+# eFTI Launchpad — Themes & Epics
 
 Themes are stakeholder-overview (login-setup-observe abstraction). Epics carry the business-level AC. Tasks are technical and deferred. Anchored to [`../architecture/v0.2.md`](../architecture/v0.2.md).
 
@@ -8,7 +8,7 @@ Themes are stakeholder-overview (login-setup-observe abstraction). Epics carry t
 | T2 | [Environments](environments/README.md) | How does a partner set up a test environment? |
 | T3 | [Counterparties](counterparties/README.md) | Who plays the other roles, and how real are they? |
 | T4 | [Testing & Reports](testing-and-reports/README.md) | How are tests run and reports produced? |
-| T5 | [User Interfaces](user-interfaces/README.md) | What do humans use to drive the testbed? |
+| T5 | [User Interfaces](user-interfaces/README.md) | What do humans use to drive the launchpad? |
 | T6 | [Operations & Reliability](operations-and-reliability/README.md) | How is it run reliably and data kept safe? |
 | T7 | [Security & Compliance](security-and-compliance/README.md) | Is it auditable? |
 | T8 | [Delivery & Documentation](delivery-and-documentation/README.md) | How is it built and explained? |

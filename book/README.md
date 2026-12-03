@@ -1,6 +1,6 @@
-# eFTI Testbed book
+# eFTI Launchpad book
 
-Source of the public book at https://kemit-ee.github.io/efti-testbed.
+Source of the public book at https://kemit-ee.github.io/efti-launchpad.
 
 Build locally (needs `mdbook` and `mdbook-mermaid`, versions pinned in `.github/workflows/book.yml`):
 

@@ -7,9 +7,9 @@ The work is organised into **eight themes**, each answering a question a stakeho
 ```mermaid
 flowchart LR
     T1["<b>1. Access</b><br/>How do partners<br/>get in?"]:::partner
-    T2["<b>2. Environments</b><br/>How is a test<br/>set up?"]:::testbed
+    T2["<b>2. Environments</b><br/>How is a test<br/>set up?"]:::launchpad
     T3["<b>3. Counterparties</b><br/>Who plays the<br/>other roles?"]:::cp
-    T4["<b>4. Testing</b><br/>How are tests<br/>and reports made?"]:::testbed
+    T4["<b>4. Testing</b><br/>How are tests<br/>and reports made?"]:::launchpad
     T1 --> T2 --> T3 --> T4
 
     T5["<b>5. Interfaces</b><br/>What do people<br/>use?"]:::partner
@@ -19,7 +19,7 @@ flowchart LR
     T5 ~~~ T6 ~~~ T7 ~~~ T8
 
     classDef partner fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#0D253F
-    classDef testbed fill:#E0F2F1,stroke:#00897B,stroke-width:2px,color:#00352F
+    classDef launchpad fill:#E0F2F1,stroke:#00897B,stroke-width:2px,color:#00352F
     classDef cp fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#5A3000
     classDef op fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#5A3000
     classDef sec fill:#FFEBEE,stroke:#E53935,stroke-width:2px,color:#5F1412
@@ -61,8 +61,8 @@ The library, the security checks, the review process and the report additions. T
 
 ## How quality is built in
 
-- **Stable interfaces.** All the testbed's own interfaces follow one documented convention, are versioned and have a machine-readable description.
-- **The testbed holds itself to its own standards.** Its own build produces signed artefacts with a bill of materials, and its isolation and sandbox self-tests must pass before any release.
+- **Stable interfaces.** All the launchpad's own interfaces follow one documented convention, are versioned and have a machine-readable description.
+- **The launchpad holds itself to its own standards.** Its own build produces signed artefacts with a bill of materials, and its isolation and sandbox self-tests must pass before any release.
 - **Documentation for partners** is generated from the interface descriptions where possible and kept current with each release.
 
 Next: [What we need](resources.md).

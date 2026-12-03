@@ -9,7 +9,7 @@
 <!-- issue-body:begin -->
 
 **AS AN** operator
-**I WANT** one console that surfaces testbed state and exposes every operator action
+**I WANT** one console that surfaces launchpad state and exposes every operator action
 **SO THAT** day-to-day operation needs no raw orchestration APIs and decisions are consistent and auditable.
 
 **Open:** frontend / dashboard tech stack.

@@ -9,7 +9,7 @@
 <!-- issue-body:begin -->
 
 
-**Q:** How is the testbed run reliably and data kept safe?
+**Q:** How is the launchpad run reliably and data kept safe?
 
 Three operational substrates other themes lean on but none own: reliability (SLOs + edge resilience as one stakeholder question), notifications (one channel-abstraction for all event types), and durability (central state outlives envs and needs DR).
 

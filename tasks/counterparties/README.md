@@ -11,7 +11,7 @@
 
 **Q:** Who plays the other roles around a partner's component, and how real are they?
 
-Whatever role(s) the partner doesn't supply, the testbed fills — from **testbed mocks** (deterministic, version-aware, always available) or from the **marketplace of certified live partner services** (curated, isolated, partner-selectable). Mocks are baseline; marketplace is the realism multiplier.
+Whatever role(s) the partner doesn't supply, the launchpad fills — from **launchpad mocks** (deterministic, version-aware, always available) or from the **marketplace of certified live partner services** (curated, isolated, partner-selectable). Mocks are baseline; marketplace is the realism multiplier.
 
 ## Theme done when
 

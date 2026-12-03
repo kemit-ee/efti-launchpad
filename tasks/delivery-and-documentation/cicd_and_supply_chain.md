@@ -1,4 +1,4 @@
-# EPIC 30 — CI/CD, Supply Chain & Test Coverage for Testbed Itself
+# EPIC 30 — CI/CD, Supply Chain & Test Coverage for Launchpad Itself
 
 ## Changes
 
@@ -9,7 +9,7 @@
 <!-- issue-body:begin -->
 
 **AS AN** operator
-**I WANT** the testbed's own build pipeline to produce signed, SBOM-bearing artefacts gated on a comprehensive test suite
+**I WANT** the launchpad's own build pipeline to produce signed, SBOM-bearing artefacts gated on a comprehensive test suite
 **SO THAT** the credibility we project onto partner images (Theme 2) is matched by what we ship ourselves, and regressions are caught before production.
 
 **Open:**
@@ -20,7 +20,7 @@
 
 ### Build pipeline
 
-- [ ] All testbed components (Portal, Orchestrator, Identity Service, Test Driver, Scanner-wrapper, Reporting, operator Console, etc.) build through a single CI pipeline.
+- [ ] All launchpad components (Portal, Orchestrator, Identity Service, Test Driver, Scanner-wrapper, Reporting, operator Console, etc.) build through a single CI pipeline.
 - [ ] Builds are reproducible: the same source produces byte-identical artefacts (or, where bit-for-bit is infeasible, behaviourally identical artefacts with documented variation).
 - [ ] Build artefacts are container images (or equivalents per the stack decision); built images are signed before being promoted.
 
@@ -38,7 +38,7 @@ The pipeline runs at least the following:
 - [ ] **Component integration tests** exercising the contract between components (Portal ↔ Orchestrator, Orchestrator ↔ Identity, etc.) against in-process or testcontainers stand-ins.
 - [ ] **Isolation suite** (Theme 2, E6): cross-env L3 unreachability, storage isolation, egress firewalling, quota enforcement. Failure blocks release.
 - [ ] **Sandboxing suite** (Theme 2, E10): every documented sandboxing constraint is exercised; an image attempting violation either fails to schedule or fails at runtime. Failure blocks release.
-- [ ] **End-to-end smoke**: provision a representative env, run a small conformance suite against the testbed's own mocks, generate and verify a signed report. Failure blocks release.
+- [ ] **End-to-end smoke**: provision a representative env, run a small conformance suite against the launchpad's own mocks, generate and verify a signed report. Failure blocks release.
 - [ ] **API contract tests**: every published API surface is exercised against its specification (E29). Drift between spec and implementation blocks release.
 
 ### Release gating

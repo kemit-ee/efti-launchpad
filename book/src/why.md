@@ -1,10 +1,10 @@
-# Why the testbed exists
+# Why the launchpad exists
 
 ## The short story
 
 Freight companies, software vendors and authorities across Europe are moving to **eFTI** (electronic Freight Transport Information): transport documents that are exchanged digitally instead of on paper. For that to work, every participant's software must talk correctly to everyone else's, and must be safe to connect to.
 
-Today there is nowhere realistic to check either. The testbed is the proposed answer.
+Today there is nowhere realistic to check either. The launchpad is the proposed answer.
 
 ## The problem
 
@@ -32,18 +32,18 @@ Give every verified participant a **shared, safe place to test**, so that proble
 
 ```mermaid
 flowchart LR
-    subgraph before["Without the testbed"]
+    subgraph before["Without the launchpad"]
         direction TB
         b1["Test alone"]:::gap --> b2["Find problems late"]:::gap --> b3["Hard to prove readiness"]:::gap
     end
-    subgraph after["With the testbed"]
+    subgraph after["With the launchpad"]
         direction TB
-        a1["Test against realistic<br/>counterparties"]:::testbed --> a2["Find problems early,<br/>incl. known attacks"]:::testbed --> a3["Hand over a signed report"]:::trust
+        a1["Test against realistic<br/>counterparties"]:::launchpad --> a2["Find problems early,<br/>incl. known attacks"]:::launchpad --> a3["Hand over a signed report"]:::trust
     end
     before ==> after
 
     classDef gap fill:#FFEBEE,stroke:#E53935,stroke-width:2px,color:#5F1412
-    classDef testbed fill:#E0F2F1,stroke:#00897B,stroke-width:2px,color:#00352F
+    classDef launchpad fill:#E0F2F1,stroke:#00897B,stroke-width:2px,color:#00352F
     classDef trust fill:#F3E5F5,stroke:#8E24AA,stroke-width:2px,color:#38093F
     style before fill:#F5F7F8,stroke:#B0BEC5
     style after fill:#F5F7F8,stroke:#B0BEC5
@@ -76,12 +76,12 @@ Participants that pass can offer their services as counterparties for others to 
 
 ## Why it must be trustworthy with your code
 
-A testbed is only useful if participants are willing to put their real software into it. That software is often the company's core intellectual property. If participants cannot be confident that nobody can read it, they will not use the testbed, and it fails at its purpose.
+A launchpad is only useful if participants are willing to put their real software into it. That software is often the company's core intellectual property. If participants cannot be confident that nobody can read it, they will not use the launchpad, and it fails at its purpose.
 
-So confidentiality is not an add-on. The design removes the ways to get at a participant's code, including for the people who run the testbed, and everything from deployment onwards is automatic, so no person needs to be involved. [Trust and safety](trust-and-safety.md) explains how, and is honest about the limits.
+So confidentiality is not an add-on. The design removes the ways to get at a participant's code, including for the people who run the launchpad, and everything from deployment onwards is automatic, so no person needs to be involved. [Trust and safety](trust-and-safety.md) explains how, and is honest about the limits.
 
-## What the testbed is not
+## What the launchpad is not
 
-> **Scope note.** Whether a testbed report counts as an official certification is a decision for governance and the authorities. It is not decided by the technical design. The testbed makes the evidence trustworthy and verifiable. Others decide what it is worth.
+> **Scope note.** Whether a launchpad report counts as an official certification is a decision for governance and the authorities. It is not decided by the technical design. The launchpad makes the evidence trustworthy and verifiable. Others decide what it is worth.
 >
 > Likewise, a clean security result means "checked against the attack library, version X". It does not mean "secure against everything".

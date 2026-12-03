@@ -9,7 +9,7 @@
 <!-- issue-body:begin -->
 
 **AS AN** operator
-**I WANT** every partner to belong to a tier that governs how much of the testbed they can consume
+**I WANT** every partner to belong to a tier that governs how much of the launchpad they can consume
 **SO THAT** central resources are shared fairly, abuse is bounded, and partners with greater needs can be promoted without code change.
 
 **Open:**

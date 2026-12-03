@@ -48,7 +48,7 @@
 - [ ] Doc-quality metrics surfaced in E25.
 
 ### Samples
-- [ ] One minimal-valid reference image per role (Gate, Platform, AAP), free for testbed use, as a comparison baseline.
+- [ ] One minimal-valid reference image per role (Gate, Platform, AAP), free for launchpad use, as a comparison baseline.
 - [ ] Sample certification reports showing the E21/E22 structure.
 
 <!-- issue-body:end -->

@@ -1,1 +1,1 @@
-# efti-testbed
+# efti-launchpad

@@ -38,7 +38,7 @@
 ### Counterparty / suite compatibility (interface to E12)
 
 - [ ] Marketplace Registry entries (Theme 3, E17) declare which (axis, version) tuples they support — possibly multiple per certified service. Discovery filters listings by the env's tuple intersected with each listing's supported tuples.
-- [ ] Testbed mocks (Theme 3) declare the same. The pairing logic (E12) is uniform: mock or marketplace, same compatibility check.
+- [ ] Launchpad mocks (Theme 3) declare the same. The pairing logic (E12) is uniform: mock or marketplace, same compatibility check.
 - [ ] Prescribed conformance suites (Theme 4, E19) declare which (role, version-tuple) they cover. A certification request (Theme 3, E16) fails if no suite covers the requested combination.
 
 ### Lifecycle of an axis version

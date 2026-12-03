@@ -9,7 +9,7 @@
 <!-- issue-body:begin -->
 
 **AS A** verified partner
-**I WANT** the testbed to mint all PKI / credentials / secrets my env needs at provisioning
+**I WANT** the launchpad to mint all PKI / credentials / secrets my env needs at provisioning
 **SO THAT** my Gate / Platform / AAP can run protocol-correct conversations (AS4 cert exchange, REST auth, eDelivery secrets) without wrangling certs by hand.
 
 **Open:** auth mechanisms on partner-API surfaces — drives which credentials are minted (mTLS / JWT / mixed).

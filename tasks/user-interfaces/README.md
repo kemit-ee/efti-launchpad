@@ -9,7 +9,7 @@
 <!-- issue-body:begin -->
 
 
-**Q:** What do humans use to drive the testbed?
+**Q:** What do humans use to drive the launchpad?
 
 Two UIs, two audiences. Both sit on the APIs from Theme 8 (E29) — no new business logic, but the UX work (wizards, accessibility, i18n, dashboards) is real and lives here.
 

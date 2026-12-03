@@ -1,6 +1,6 @@
 # Who is who
 
-Several kinds of people and software meet around the testbed. This chapter names them, so the rest of the book is easy to follow.
+Several kinds of people and software meet around the launchpad. This chapter names them, so the rest of the book is easy to follow.
 
 ## The people
 
@@ -11,7 +11,7 @@ flowchart LR
     QA["<b>QA lead</b><br/>runs tests, reads reports"]:::partner
     OP["<b>Operator</b><br/>verifies, certifies"]:::op
     CU["<b>Security curators</b><br/>review new attacks"]:::sec
-    TB(["<b>The Testbed</b>"]):::testbed
+    TB(["<b>The Launchpad</b>"]):::launchpad
     RC["<b>Report consumer</b><br/>customer, certifier,<br/>regulator"]:::trust
 
     BO --> TB
@@ -22,7 +22,7 @@ flowchart LR
     TB ==>|"signed report"| RC
 
     classDef partner fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#0D253F
-    classDef testbed fill:#E0F2F1,stroke:#00897B,stroke-width:2px,color:#00352F
+    classDef launchpad fill:#E0F2F1,stroke:#00897B,stroke-width:2px,color:#00352F
     classDef cp fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#5A3000
     classDef op fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#5A3000
     classDef sec fill:#FFEBEE,stroke:#E53935,stroke-width:2px,color:#5F1412
@@ -33,7 +33,7 @@ flowchart LR
 | Who | What they do | What they decide |
 |---|---|---|
 | **Business owner** (participant) | Decides to take part and accepts the terms | Which products and roles are in scope |
-| **Developer** (participant) | Packages the software as a Docker image and submits it (or a reference to it) to the testbed | How the software is built |
+| **Developer** (participant) | Packages the software as a Docker image and submits it (or a reference to it) to the launchpad | How the software is built |
 | **QA / certification lead** (participant) | Runs the tests and security checks, reads the reports | Whether the software is ready |
 | **Operator** | Verifies partners, issues access keys, manages usage limits, certifies services, removes partners for cause | Who may join and who may stay |
 | **Security curators** | Review newly submitted attack vectors before they are shared | What enters the shared attack library |
@@ -43,7 +43,7 @@ flowchart LR
 
 ## The software roles
 
-eFTI has three kinds of software that exchange transport data. The testbed can stand in for any of them.
+eFTI has three kinds of software that exchange transport data. The launchpad can stand in for any of them.
 
 A transport inspection touches all three in a chain. An authority asks for data, the request travels through the roles, and the answer comes back the same way.
 
@@ -51,10 +51,10 @@ A transport inspection touches all three in a chain. An authority asks for data,
 flowchart LR
     A["<b>Authority</b><br/>inspector's application"]:::trust --> B["<b>AAP</b><br/>Authority Access Point"]:::cp
     B --> C["<b>Gate</b><br/>national access component"]:::partner
-    C --> D["<b>Platform</b><br/>holds the transport data"]:::testbed
+    C --> D["<b>Platform</b><br/>holds the transport data"]:::launchpad
 
     classDef partner fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#0D253F
-    classDef testbed fill:#E0F2F1,stroke:#00897B,stroke-width:2px,color:#00352F
+    classDef launchpad fill:#E0F2F1,stroke:#00897B,stroke-width:2px,color:#00352F
     classDef cp fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#5A3000
     classDef trust fill:#F3E5F5,stroke:#8E24AA,stroke-width:2px,color:#38093F
 ```
@@ -78,6 +78,6 @@ The certified system, used by businesses, where transport data is created, held 
 
 ## One rule that keeps things simple
 
-**Each test environment holds exactly one partner's software.** The testbed supplies everything else around it. A partner who wants to test two of their own products, say a Gate and a Platform, runs **two environments side by side**. They never share one. This keeps every environment sealed and every result unambiguous.
+**Each test environment holds exactly one partner's software.** The launchpad supplies everything else around it. A partner who wants to test two of their own products, say a Gate and a Platform, runs **two environments side by side**. They never share one. This keeps every environment sealed and every result unambiguous.
 
 Next: [A partner's journey](partner-journey.md) walks through the experience from joining to the signed report.

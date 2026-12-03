@@ -1,6 +1,6 @@
 # A partner's journey
 
-From first contact to a signed report. Each column (lane) in the picture is a party, and every arrow that crosses a lane boundary is a handover. Note how little the operator is involved: **joining is the only step where a person at the testbed acts.** From the moment you submit your Docker image, everything is automatic.
+From first contact to a signed report. Each column (lane) in the picture is a party, and every arrow that crosses a lane boundary is a handover. Note how little the operator is involved: **joining is the only step where a person at the launchpad acts.** From the moment you submit your Docker image, everything is automatic.
 
 ## The journey, lane by lane
 
@@ -16,7 +16,7 @@ swimlane-beta TB
     run[3. Start functional<br/>and security tests]
     read([4. Read signed report])
   end
-  subgraph testbed [Testbed, fully automatic]
+  subgraph launchpad [Launchpad, fully automatic]
     check[Validate and scan]
     build[Build private<br/>environment]
     ready{Ready?}
@@ -34,10 +34,10 @@ swimlane-beta TB
 
   classDef partnerC fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#0D253F;
   classDef operatorC fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#5A3000;
-  classDef testbedC fill:#E0F2F1,stroke:#00897B,stroke-width:2px,color:#00352F;
+  classDef launchpadC fill:#E0F2F1,stroke:#00897B,stroke-width:2px,color:#00352F;
   class apply,submit,run,read partnerC;
   class verify,key operatorC;
-  class check,build,ready,explain,test,sign testbedC;
+  class check,build,ready,explain,test,sign launchpadC;
 ```
 
 ## What you provide, and what you don't
@@ -47,9 +47,9 @@ You provide:
 - your software as a **Docker image**, submitted in one of two ways: you **upload the image**, or you **give a reference** to it in your own private store, with a temporary read-only credential,
 - a short description of how it starts and what it needs (ports, settings, a "ready" signal).
 
-You do **not** provide: servers, test counterparties, test certificates, test data. The testbed supplies all of these.
+You do **not** provide: servers, test counterparties, test certificates, test data. The launchpad supplies all of these.
 
-> **No person in the loop.** Because setup is fully automatic, nobody at the testbed ever has to log in to your deployment, fix it by hand, or look at it. If something is wrong, you get a clear, automatic explanation. This is also what makes it possible to promise that your code stays private. See [Trust and safety](trust-and-safety.md).
+> **No person in the loop.** Because setup is fully automatic, nobody at the launchpad ever has to log in to your deployment, fix it by hand, or look at it. If something is wrong, you get a clear, automatic explanation. This is also what makes it possible to promise that your code stays private. See [Trust and safety](trust-and-safety.md).
 
 ## The life of an environment
 

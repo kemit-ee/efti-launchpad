@@ -18,7 +18,7 @@
 
 ### Trigger
 - [ ] Partner explicitly requests certification of (digest, role, tuple). Never automatic.
-- [ ] Testbed provisions a dedicated env, runs the prescribed suite (E19) against the image, produces a Report (E21).
+- [ ] Launchpad provisions a dedicated env, runs the prescribed suite (E19) against the image, produces a Report (E21).
 - [ ] The Report's overall pass/fail is the verdict.
 
 ### Certified record
