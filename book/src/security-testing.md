@@ -1,20 +1,20 @@
 # Security testing
 
-Passing functional tests shows that your software **works**. It does not show that it is **protected**. The testbed does both, and the second part gets better over time, because participants share what they learn.
+Passing functional tests shows that your software **works**. It does not show that it is **protected**. The launchpad does both, and the second part gets better over time, because participants share what they learn.
 
 ## How it works
 
-The testbed keeps a **shared attack library**: a curated, versioned collection of known attack methods. Each entry is a ready-to-run check. You run the library against your own software and see, for each attack, whether you are exposed and how to fix it.
+The launchpad keeps a **shared attack library**: a curated, versioned collection of known attack methods. Each entry is a ready-to-run check. You run the library against your own software and see, for each attack, whether you are exposed and how to fix it.
 
 ```mermaid
 flowchart LR
     N["<b>New attack<br/>found</b><br/>by a partner"]:::partner -->|"submit"| L[("<b>Attack<br/>library</b>")]:::sec
     L --> S["<b>Security<br/>checks</b>"]:::sec
-    S -->|"probe"| E["<b>Your<br/>environment</b>"]:::testbed
+    S -->|"probe"| E["<b>Your<br/>environment</b>"]:::launchpad
     E --> F["<b>Findings</b><br/>safe or exposed,<br/>with fix guidance"]:::trust
 
     classDef partner fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#0D253F
-    classDef testbed fill:#E0F2F1,stroke:#00897B,stroke-width:2px,color:#00352F
+    classDef launchpad fill:#E0F2F1,stroke:#00897B,stroke-width:2px,color:#00352F
     classDef cp fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#5A3000
     classDef op fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#5A3000
     classDef sec fill:#FFEBEE,stroke:#E53935,stroke-width:2px,color:#5F1412
@@ -59,13 +59,13 @@ swimlane-beta TB
 
   classDef partnerC fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#0D253F;
   classDef opC fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#5A3000;
-  classDef testbedC fill:#E0F2F1,stroke:#00897B,stroke-width:2px,color:#00352F;
+  classDef launchpadC fill:#E0F2F1,stroke:#00897B,stroke-width:2px,color:#00352F;
   classDef secC fill:#FFEBEE,stroke:#E53935,stroke-width:2px,color:#5F1412;
   classDef trustC fill:#F3E5F5,stroke:#8E24AA,stroke-width:2px,color:#38093F;
   class found,submit partnerC;
   class repro,ok,reject secC;
   class hold,publish trustC;
-  class rerun,fix testbedC;
+  class rerun,fix launchpadC;
 ```
 
 The life of an attack entry:

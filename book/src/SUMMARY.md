@@ -2,8 +2,8 @@
 
 [Welcome](introduction.md)
 
-- [Why the testbed exists](why.md)
-- [The testbed at a glance](at-a-glance.md)
+- [Why the launchpad exists](why.md)
+- [The launchpad at a glance](at-a-glance.md)
 - [Who is who](who-is-who.md)
 - [A partner's journey](partner-journey.md)
 - [Your counterparties](counterparties.md)

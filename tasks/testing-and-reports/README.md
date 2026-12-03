@@ -21,6 +21,6 @@ Two execution modes (prescribed suite = default version-aware pass/fail; playgro
 
 **Reports**
 - [ ] [E21 — Per-Run Report Generation & Storage](report_generation.md): each run produces a Report with all required fields; Reports outlive envs; partners can list and read their own.
-- [ ] [E22 — Report Signing, Attestation & Distribution](report_attestation.md): signed by the testbed, third-party-verifiable, exportable in machine-readable form.
+- [ ] [E22 — Report Signing, Attestation & Distribution](report_attestation.md): signed by the launchpad, third-party-verifiable, exportable in machine-readable form.
 
 <!-- issue-body:end -->

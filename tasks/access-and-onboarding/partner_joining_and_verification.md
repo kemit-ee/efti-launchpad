@@ -17,7 +17,7 @@
 ## Acceptance Criteria
 
 ### Public discovery
-- [ ] Public "Join the Testbed" page (linked from main entry and from E31 docs) explains: who it's for, accepted participant categories, what verification entails, expected timelines, what the access key grants.
+- [ ] Public "Join the Launchpad" page (linked from main entry and from E31 docs) explains: who it's for, accepted participant categories, what verification entails, expected timelines, what the access key grants.
 - [ ] Reachable without authentication; indexed for search.
 
 ### Application

@@ -10,7 +10,7 @@
 
 **AS AN** operator
 **I WANT** to issue, rotate, suspend, and revoke access keys tied to verified partner records
-**SO THAT** only verified eFTI participants can use the testbed and misuse can be cut off without disrupting other partners.
+**SO THAT** only verified eFTI participants can use the launchpad and misuse can be cut off without disrupting other partners.
 
 **Open:**
 

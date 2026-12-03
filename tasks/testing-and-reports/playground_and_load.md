@@ -28,13 +28,13 @@
 
 - [ ] A partner runs a scenario against one of their envs. Like prescribed suites (E19), the run is a first-class resource.
 - [ ] Scenarios can issue requests through any of the env's surfaces — partner endpoints, mock counterparties, marketplace counterparties — within the env's network boundary.
-- [ ] Scenarios can drive testbed-mock behaviour (Theme 3, E13–E15) via the documented control axes — inject delays, errors, malformed payloads — without leaving the partner's tenant.
+- [ ] Scenarios can drive launchpad-mock behaviour (Theme 3, E13–E15) via the documented control axes — inject delays, errors, malformed payloads — without leaving the partner's tenant.
 
 ### Load shape control
 
 - [ ] Load shape primitives exposed: constant RPS, ramp, step, spike, sustained-then-cooldown. Concrete grammar deferred to the DSL design.
 - [ ] Sustained RPS and concurrent virtual users are bounded by the partner's tier (Theme 1, E4 — `Test-driver load ceiling`). Exceeding is rejected at scenario-validate time with a clear error.
-- [ ] Within tier bounds, partners may freely choose load shapes; the testbed does not second-guess.
+- [ ] Within tier bounds, partners may freely choose load shapes; the launchpad does not second-guess.
 
 ### Assertions and outcomes
 

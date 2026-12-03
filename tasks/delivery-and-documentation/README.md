@@ -11,7 +11,7 @@
 
 **Q:** How is it built, kept stable, and explained to partners?
 
-The testbed's own APIs need stability, its own build needs the supply-chain hygiene it asks of partner images, and partners need documentation to actually onboard.
+The launchpad's own APIs need stability, its own build needs the supply-chain hygiene it asks of partner images, and partners need documentation to actually onboard.
 
 ## Theme done when
 

@@ -9,7 +9,7 @@
 <!-- issue-body:begin -->
 
 **AS A** verified partner whose env contains a Gate or a Platform but not an Authority/AAP
-**I WANT** the testbed to supply a deterministic, controllable Authority mock
+**I WANT** the launchpad to supply a deterministic, controllable Authority mock
 **SO THAT** my partner-supplied component can be probed with realistic authority-side query flows — identifier search, dataset request, follow-up — without my having to also implement and supply an AAP.
 
 **Open:**

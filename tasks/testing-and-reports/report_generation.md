@@ -24,7 +24,7 @@
 - [ ] **Per-assertion**: id, pass/fail, observed-vs-expected payload refs (full payloads stored separately on partner request), wall-clock timestamps.
 - [ ] **Aggregates**: verdict (pass / fail / partial-due-to-stop / infrastructure-flake), assertion counts by outcome, resource usage, total wall-clock.
 - [ ] **Coverage map**: which tuple axes each scenario exercised.
-- [ ] **Testbed metadata**: orchestrator version, suite engine version, signing material reference (E22).
+- [ ] **Launchpad metadata**: orchestrator version, suite engine version, signing material reference (E22).
 
 ### Generation
 - [ ] Automatic at run completion (success / failure / stop); partner doesn't opt in.

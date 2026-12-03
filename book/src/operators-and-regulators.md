@@ -1,10 +1,10 @@
 # For operators and regulators
 
-This page is for people who run the testbed or who rely on what it produces.
+This page is for people who run the launchpad or who rely on what it produces.
 
-## If you operate the testbed
+## If you operate the launchpad
 
-The operator's role is deliberately narrow. The testbed is designed to run itself, so that people are not needed inside a partner's environment.
+The operator's role is deliberately narrow. The launchpad is designed to run itself, so that people are not needed inside a partner's environment.
 
 <div class="cards">
 <div class="card teal">
@@ -32,7 +32,7 @@ swimlane-beta TB
     good[Genuine and unaltered:<br/>read what was tested]
     bad[Do not rely on it]
   end
-  subgraph tbp [Testbed, published once]
+  subgraph tbp [Launchpad, published once]
     pub[Public signing<br/>information]
   end
   recv --> check
@@ -43,23 +43,23 @@ swimlane-beta TB
 
   classDef partnerC fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#0D253F;
   classDef opC fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#5A3000;
-  classDef testbedC fill:#E0F2F1,stroke:#00897B,stroke-width:2px,color:#00352F;
+  classDef launchpadC fill:#E0F2F1,stroke:#00897B,stroke-width:2px,color:#00352F;
   classDef secC fill:#FFEBEE,stroke:#E53935,stroke-width:2px,color:#5F1412;
   classDef trustC fill:#F3E5F5,stroke:#8E24AA,stroke-width:2px,color:#38093F;
   class recv,check,valid,good,bad trustC;
-  class pub testbedC;
+  class pub launchpadC;
 ```
 
 A genuine report states:
 
-- which testbed issued it,
+- which launchpad issued it,
 - which partner it concerns,
 - exactly which version of their software was tested (identified by a fingerprint),
 - the combination of protocol versions used,
 - which test suite and which version of the attack library were run,
 - the date and the outcome of each check.
 
-> **What a report is not.** It is evidence of a test, signed by the testbed. Whether that evidence counts as official certification, and for what, is a decision for governance and the authorities. A report contains no code, no internal data and no raw logs, unless the partner chose to attach them.
+> **What a report is not.** It is evidence of a test, signed by the launchpad. Whether that evidence counts as official certification, and for what, is a decision for governance and the authorities. A report contains no code, no internal data and no raw logs, unless the partner chose to attach them.
 
 Security findings are private to the partner. They appear in a report you are shown only if the partner included them. A report that states the attack-library version tells you exactly what was checked, and by extension what was not.
 

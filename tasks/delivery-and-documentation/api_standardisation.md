@@ -8,9 +8,9 @@
 
 <!-- issue-body:begin -->
 
-**AS A** verified partner integrating my own tooling against the testbed
-**I WANT** every testbed API I depend on to follow consistent versioning, error semantics, pagination, and schema discoverability rules
-**SO THAT** I can build durable integrations without surprises when the testbed evolves.
+**AS A** verified partner integrating my own tooling against the launchpad
+**I WANT** every launchpad API I depend on to follow consistent versioning, error semantics, pagination, and schema discoverability rules
+**SO THAT** I can build durable integrations without surprises when the launchpad evolves.
 
 **Open:**
 
@@ -54,6 +54,6 @@
 ### Stability commitments
 
 - [ ] A documented stability tier per surface: experimental / beta / stable. Stable surfaces honour the deprecation window; experimental surfaces explicitly may change without it.
-- [ ] No partner-facing surface is in `experimental` past v1.0 of the testbed; everything partners are expected to integrate with is `stable` by then.
+- [ ] No partner-facing surface is in `experimental` past v1.0 of the launchpad; everything partners are expected to integrate with is `stable` by then.
 
 <!-- issue-body:end -->

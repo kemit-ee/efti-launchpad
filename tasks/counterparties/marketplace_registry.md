@@ -10,7 +10,7 @@
 
 **AS A** verified partner creating an env
 **I WANT** to see which other partners' certified services are available as counterparties for the roles I am not playing, and choose one per role-slot
-**SO THAT** my test runs use real implementations from real vendors where available, falling back to testbed mocks only when no certified service exists for the role and version combination I need.
+**SO THAT** my test runs use real implementations from real vendors where available, falling back to launchpad mocks only when no certified service exists for the role and version combination I need.
 
 **Open:**
 
@@ -28,12 +28,12 @@
 
 - [ ] When a partner creates an env, for each role they are not supplying themselves, the Portal shows the list of marketplace-available services filtered by the env's version-matrix selection (Theme 2, E11).
 - [ ] Listings the partner is not eligible to use (because the env's version-matrix combination is incompatible) are hidden, not greyed out.
-- [ ] The list always includes the testbed mocks (Theme 3, E13/E14/E15) as a baseline fallback option per role.
+- [ ] The list always includes the launchpad mocks (Theme 3, E13/E14/E15) as a baseline fallback option per role.
 
 ### Selection
 
-- [ ] A partner selects exactly one counterparty per role-slot in their env. They may mix: e.g. a marketplace Platform + a testbed-mock AAP + N testbed-mock peer Gates.
-- [ ] If a required role-slot has neither a compatible marketplace service nor an enabled testbed mock (operator-configurable), env-create is rejected with a clear error.
+- [ ] A partner selects exactly one counterparty per role-slot in their env. They may mix: e.g. a marketplace Platform + a launchpad-mock AAP + N launchpad-mock peer Gates.
+- [ ] If a required role-slot has neither a compatible marketplace service nor an enabled launchpad mock (operator-configurable), env-create is rejected with a clear error.
 - [ ] Once an env is provisioned, its counterparty bindings are immutable — the env is bound to those specific services for its lifetime, even if a service's marketplace listing later changes or is retracted.
 
 ### Routing
@@ -43,8 +43,8 @@
 
 ### Health and availability
 
-- [ ] Each listed service's health is monitored by the testbed (Theme 6, E25 — service-level reliability). A service in failed health is shown as "unavailable" but not auto-removed from the registry.
-- [ ] Env-create against an "unavailable" counterparty either fails or proceeds with a testbed-mock substitution depending on partner choice at create time. The choice is recorded on the env.
+- [ ] Each listed service's health is monitored by the launchpad (Theme 6, E25 — service-level reliability). A service in failed health is shown as "unavailable" but not auto-removed from the registry.
+- [ ] Env-create against an "unavailable" counterparty either fails or proceeds with a launchpad-mock substitution depending on partner choice at create time. The choice is recorded on the env.
 
 ### Per-counterparty configuration by the env
 

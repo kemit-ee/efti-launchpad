@@ -25,9 +25,9 @@
 - [ ] Opt-in starts a long-running counterparty deployment: the orchestrator provisions a dedicated "service-host env" (similar to a normal env, but role: counterparty-host, and lifecycle: long-running rather than 4h-idle / 7d-delete).
 - [ ] The counterparty's resource consumption counts against the partner's tier (Theme 1, E4) — concurrent marketplace counterparty slots is a tier dimension.
 
-### Runtime obligations (enforced by the testbed where mechanical, surfaced where not)
+### Runtime obligations (enforced by the launchpad where mechanical, surfaced where not)
 
-- [ ] **No-data-retention**: the counterparty's storage is the testbed's, not the partner's. Any state the service writes lives in testbed-managed storage that is purged when the listing ends. The partner does not, and cannot, export request payloads from selecting envs.
+- [ ] **No-data-retention**: the counterparty's storage is the launchpad's, not the partner's. Any state the service writes lives in launchpad-managed storage that is purged when the listing ends. The partner does not, and cannot, export request payloads from selecting envs.
 - [ ] **No cross-selection inference**: the counterparty's runtime cannot identify which selecting env or which selecting partner is currently driving it, beyond what the protocol itself exposes (e.g. AS4 cert subjects). Anonymisation policy (E17) governs what is exposed.
 - [ ] **Uptime expectation**: the partner commits to an expected availability percentage over a rolling window; sustained breach can result in delisting per operator policy.
 - [ ] **No abuse of position**: a marketplace counterparty cannot deliberately produce different behaviour for different selecting partners (favoritism, sabotage). Behavioural drift detection is operator-monitored (Theme 5, E24).

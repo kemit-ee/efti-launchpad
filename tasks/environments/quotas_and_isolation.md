@@ -21,9 +21,9 @@
 ### Network isolation
 
 - [ ] Every env runs in its own network namespace. There is no L3 reachability between envs.
-- [ ] An egress firewall is applied per env. The default policy is **deny**; only the following destinations are allowed: (a) declared counterparties' endpoints inside the env, (b) testbed services the env explicitly needs (identity service, log shipper, metric scraper), (c) DNS resolvers under testbed control.
+- [ ] An egress firewall is applied per env. The default policy is **deny**; only the following destinations are allowed: (a) declared counterparties' endpoints inside the env, (b) launchpad services the env explicitly needs (identity service, log shipper, metric scraper), (c) DNS resolvers under launchpad control.
 - [ ] Egress to the public internet from inside an env is denied by default; if enabled per tier, it is logged in full and counted against the partner's egress quota.
-- [ ] Ingress to env services from outside the env is brokered through the testbed; no env service is directly exposed to the public internet by default.
+- [ ] Ingress to env services from outside the env is brokered through the launchpad; no env service is directly exposed to the public internet by default.
 
 ### Compute and memory limits
 

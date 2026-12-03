@@ -9,7 +9,7 @@
 <!-- issue-body:begin -->
 
 **AS A** verified partner whose env contains a Gate or an AAP but not a Platform
-**I WANT** the testbed to supply a deterministic, controllable Platform mock
+**I WANT** the launchpad to supply a deterministic, controllable Platform mock
 **SO THAT** my partner-supplied component can exercise the full Gate↔Platform protocol — dataset retrieval, follow-up, subset filtering, error responses — without my having to also implement and supply a Platform.
 
 **Open:**

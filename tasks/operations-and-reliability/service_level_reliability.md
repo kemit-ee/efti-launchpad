@@ -72,7 +72,7 @@ Each indicator has: documented target, current actual, error budget over rolling
 
 ### Public verification endpoints
 - [ ] Signed-report verifier (E22): read-only, rate-limited, cache-friendly, no side effects.
-- [ ] Marketplace counterparty endpoints (E17): routed through testbed ingress; underlying env infra never directly addressable.
+- [ ] Marketplace counterparty endpoints (E17): routed through launchpad ingress; underlying env infra never directly addressable.
 
 ### Edge-event observability
 - [ ] Edge events (rate-limit, WAF block, DDoS-mitigation, TLS handshake fail) feed metrics + (where relevant) audit log.

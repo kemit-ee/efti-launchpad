@@ -1,13 +1,13 @@
 # Publishing the book (handoff notes)
 
-For whoever pushes this: a person or another Claude instance with access to the GitHub account. Goal: get the mdBook live at **https://kemit-ee.github.io/efti-testbed/**.
+For whoever pushes this: a person or another Claude instance with access to the GitHub account. Goal: get the mdBook live at **https://kemit-ee.github.io/efti-launchpad/**.
 
 ## State of things
 
 - Branch **`planning/v0.3`**, based on `planning/v0.2`. It is already merged into `origin/main` (PR #45), so a PR from this branch shows only the v0.3 and book changes.
 - Tag **`v0.3`** (annotated) points at the tip of `planning/v0.3`. It marks architecture v0.3 and the first public book.
 - Two commits: `architecture/v0.3.md`, then the book (`book/`), the CI workflow (`.github/workflows/book.yml`) and a `.gitignore` entry for `_site/`.
-- **Nothing has been pushed.** The remote is `origin` = `https://github.com/kemit-ee/efti-testbed`.
+- **Nothing has been pushed.** The remote is `origin` = `https://github.com/kemit-ee/efti-launchpad`.
 - Local `main` is stale (behind `origin/main`). Ignore it and do not merge locally.
 
 ## How publishing works
@@ -37,29 +37,29 @@ It builds with `mdbook` 0.4.52 and `mdbook-mermaid` 0.14.1 (installed with `carg
    ```
    gh pr create --base main --head planning/v0.3 \
      --title "v0.3: architecture and public mdBook" \
-     --body "Adds architecture v0.3 (code confidentiality, zero-touch deployment, security testing) and the mdBook for kemit-ee.github.io/efti-testbed. See book/PUBLISHING.md."
+     --body "Adds architecture v0.3 (code confidentiality, zero-touch deployment, security testing) and the mdBook for kemit-ee.github.io/efti-launchpad. See book/PUBLISHING.md."
    gh pr checks --watch
    ```
    The `build` check must pass (it runs `mdbook build book`).
 4. **Enable GitHub Pages once (needs repo admin), before merging.**
    ```
-   gh api repos/kemit-ee/efti-testbed/pages
+   gh api repos/kemit-ee/efti-launchpad/pages
    ```
-   - If that returns 404 (Pages not enabled): `gh api -X POST repos/kemit-ee/efti-testbed/pages -f build_type=workflow`
-   - If it exists but `build_type` is not `workflow`: `gh api -X PUT repos/kemit-ee/efti-testbed/pages -f build_type=workflow`
+   - If that returns 404 (Pages not enabled): `gh api -X POST repos/kemit-ee/efti-launchpad/pages -f build_type=workflow`
+   - If it exists but `build_type` is not `workflow`: `gh api -X PUT repos/kemit-ee/efti-launchpad/pages -f build_type=workflow`
    - If you lack admin rights: ask the user to set **Settings → Pages → Source = GitHub Actions**.
 
-   Also check `gh repo view kemit-ee/efti-testbed --json visibility`. On a private repo, Pages needs a paid plan.
+   Also check `gh repo view kemit-ee/efti-launchpad --json visibility`. On a private repo, Pages needs a paid plan.
 5. **Merge the PR with a merge commit** (`gh pr merge <n> --merge`), not squash or rebase. This matches how PR #45 was merged and keeps the `v0.3` tag in `main`'s history. **Merging publishes the site, so only do it if the user has asked you to publish.** If `main` is protected or needs review, stop and tell the user.
 6. **Watch the deploy.** `gh run list --workflow book.yml` then `gh run watch <id>`. The `deploy` job prints the page URL.
 
 ## Verify
 
-- `curl -sI https://kemit-ee.github.io/efti-testbed/ | head -1` should be `200`. Allow a minute after the deploy.
-- Mermaid renders in the **browser**, so curl cannot prove the diagrams work. If a headless browser exists, screenshot `.../partner-journey.html` and check that the swimlane (three coloured lanes: Operator, Partner, Testbed) is drawn:
+- `curl -sI https://kemit-ee.github.io/efti-launchpad/ | head -1` should be `200`. Allow a minute after the deploy.
+- Mermaid renders in the **browser**, so curl cannot prove the diagrams work. If a headless browser exists, screenshot `.../partner-journey.html` and check that the swimlane (three coloured lanes: Operator, Partner, Launchpad) is drawn:
   ```
   google-chrome --headless --no-sandbox --virtual-time-budget=8000 --window-size=1100,1500 \
-    --screenshot=/tmp/check.png https://kemit-ee.github.io/efti-testbed/partner-journey.html
+    --screenshot=/tmp/check.png https://kemit-ee.github.io/efti-launchpad/partner-journey.html
   ```
 
 ## If something fails
@@ -72,7 +72,7 @@ It builds with `mdbook` 0.4.52 and `mdbook-mermaid` 0.14.1 (installed with `carg
 | Build fails installing tools | Network or crates.io issue. Re-run. Versions are pinned in the workflow `env`. |
 | Site is up but diagrams show raw text | `book/mermaid.min.js` is missing or was overwritten (see below). |
 | Docs-only change does not redeploy | The path filter. Run `gh workflow run book.yml --ref main`. |
-| 404 on all pages after a green deploy | Wait a minute. Then check Pages source and that `site-url` in `book/book.toml` is `/efti-testbed/`. |
+| 404 on all pages after a green deploy | Wait a minute. Then check Pages source and that `site-url` in `book/book.toml` is `/efti-launchpad/`. |
 
 ## Do not
 

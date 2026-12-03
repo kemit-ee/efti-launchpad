@@ -1,5 +1,5 @@
 [book]
-title = "eFTI Testbed"
+title = "eFTI Launchpad"
 description = "A shared, safe place to test eFTI implementations before they go live."
 authors = ["KeMIT"]
 language = "en"
@@ -13,8 +13,8 @@ create-missing = false
 command = "mdbook-mermaid"
 
 [output.html]
-site-url = "/efti-testbed/"
-git-repository-url = "https://github.com/kemit-ee/efti-testbed"
+site-url = "/efti-launchpad/"
+git-repository-url = "https://github.com/kemit-ee/efti-launchpad"
 default-theme = "light"
 preferred-dark-theme = "navy"
 additional-css = ["theme/custom.css"]

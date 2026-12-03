@@ -9,7 +9,7 @@
 <!-- issue-body:begin -->
 
 **AS A** verified partner
-**I WANT** to declare which Docker image of mine goes into my env, and have the testbed pull and run exactly that image — not a moved-tag surprise
+**I WANT** to declare which Docker image of mine goes into my env, and have the launchpad pull and run exactly that image — not a moved-tag surprise
 **SO THAT** my test runs are reproducible and my results bind to a specific bit-for-bit build of my software.
 
 **Open:**

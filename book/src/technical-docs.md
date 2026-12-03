@@ -8,11 +8,11 @@ This book is the business-level view. The full technical design is kept in the r
 
 | What | Where |
 |---|---|
-| Current architecture (v0.3) | [`architecture/v0.3.md`](https://github.com/kemit-ee/efti-testbed/blob/main/architecture/v0.3.md) |
+| Current architecture (v0.3) | [`architecture/v0.3.md`](https://github.com/kemit-ee/efti-launchpad/blob/main/architecture/v0.3.md) |
 | Version history (what changed, in plain words) | [Version history](version-history.md) |
-| Previous versions | [v0.2](https://github.com/kemit-ee/efti-testbed/blob/main/architecture/v0.2.md), [v0.1](https://github.com/kemit-ee/efti-testbed/blob/main/architecture/v0.1.md) |
-| Themes and epics with acceptance criteria | [`tasks/`](https://github.com/kemit-ee/efti-testbed/tree/main/tasks) |
-| Source of this book | [`book/`](https://github.com/kemit-ee/efti-testbed/tree/main/book) |
+| Previous versions | [v0.2](https://github.com/kemit-ee/efti-launchpad/blob/main/architecture/v0.2.md), [v0.1](https://github.com/kemit-ee/efti-launchpad/blob/main/architecture/v0.1.md) |
+| Themes and epics with acceptance criteria | [`tasks/`](https://github.com/kemit-ee/efti-launchpad/tree/main/tasks) |
+| Source of this book | [`book/`](https://github.com/kemit-ee/efti-launchpad/tree/main/book) |
 
 ## What changed in v0.3
 

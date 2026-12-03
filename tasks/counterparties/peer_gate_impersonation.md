@@ -9,7 +9,7 @@
 <!-- issue-body:begin -->
 
 **AS A** verified partner whose env contains a Gate
-**I WANT** the testbed to spawn N distinct peer-Gate containers around my Gate
+**I WANT** the launchpad to spawn N distinct peer-Gate containers around my Gate
 **SO THAT** I can test cross-border AS4 with realistic peer diversity — distinct certificates, distinct endpoint URLs, distinct message-correlation state per peer — rather than one process pretending to be many gates.
 
 **Open:**
@@ -40,7 +40,7 @@
 
 - [ ] Each peer Gate supports the AS4 messages required for cross-border eFTI: `identifierQuery` / `identifierResponse`, `uilQuery` / `uilResponse`, `postFollowUpRequest`.
 - [ ] The protocol version (AS4 profile, XSD version) is determined by the env's version-matrix selection (Theme 2, E11) — peer Gates speak the same versions the partner Gate is being tested at.
-- [ ] If a marketplace certified peer Gate is selected for one or more peer slots (Theme 3, E17), it substitutes for the testbed mock in that slot. The mixing is transparent to the partner Gate.
+- [ ] If a marketplace certified peer Gate is selected for one or more peer slots (Theme 3, E17), it substitutes for the launchpad mock in that slot. The mixing is transparent to the partner Gate.
 
 ### Resource accounting
 
